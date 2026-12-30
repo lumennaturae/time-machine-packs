@@ -1,2 +1,7 @@
-# time-machine-packs
-The cities that Time Machine Aotearoa reads.
+# The cities of Time Machine Aotearoa
+
+The files that the app Time Machine Aotearoa reads. You don't need to download anything here: the app does it by itself.
+
+- **Ōtautahi**, 354 MB. Christchurch from 1850 to today. Its pictures are credited in the app and beside each release.
+
+Made in Aotearoa by Lumen Naturae. hello@lumennaturae.org
