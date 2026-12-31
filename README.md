@@ -5,6 +5,6 @@ The files that the app Time Machine Aotearoa reads. You don't need to download a
 - **Ōtautahi**, 484 MB. Christchurch from 1850 to today. Its pictures are credited in the app and beside each release.
 - **Tāmaki Makaurau**, 815 MB. Auckland from 1842 to today. Its pictures are credited in the app and beside each release.
 - **Ōtepoti**, 446 MB. Dunedin from 1872 to today. Its pictures are credited in the app and beside each release.
-- **Pōneke**, 735 MB. Wellington from 1840 to today. Its pictures are credited in the app and beside each release.
+- **Pōneke**, 736 MB. Wellington from 1840 to today. Its pictures are credited in the app and beside each release.
 
 Made in Aotearoa by Lumen Naturae. hello@lumennaturae.org
